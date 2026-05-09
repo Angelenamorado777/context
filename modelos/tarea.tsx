@@ -1,5 +1,6 @@
 export interface Task {
   id: string;
   title: string;
-  status: string;
+  description?: string; 
+  status: 'Pendiente' | 'En Proceso' | 'Completada'; 
 }

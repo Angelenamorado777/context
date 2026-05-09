@@ -13,7 +13,7 @@ export const TaskProvider = ({ children }: { children: React.ReactNode }) => {
   const [tasks, setTasks] = useState<Task[]>([]);
   const addTask = (title: string) => {
     const newTask: Task = {
-      id: Date.now().toString(), // Genera un ID único basado en el tiempo
+      id: Date.now().toString(), 
       title,
       status: 'Pendiente'
     };
