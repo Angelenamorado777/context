@@ -27,28 +27,32 @@ function TodoApp() {
   };
 
   return (
-    <div className="p-4 sm:p-8 max-w-5xl mx-auto text-slate-900">
+    <div className="p-4 sm:p-8 max-w-5xl mx-auto text-black">
       <header className="mb-10 text-center">
-        <h1 className="text-4xl font-extrabold text-blue-700">Mi Task Manager</h1>
+        <h1 className="text-4xl font-extrabold text-black">Mi Task Manager</h1>
       </header>
+
       <form onSubmit={handleSubmit} className="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
           <input
-            className="border p-3 rounded-lg focus:ring-2 focus:ring-black-500 outline-none text-black"
+            className="border p-3 rounded-lg focus:ring-2 focus:ring-black outline-none text-black"
             placeholder="Título de la tarea"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             required
           />
           <input
-            className="border p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none text-black"
+            className="border p-3 rounded-lg focus:ring-2 focus:ring-black outline-none text-black"
             placeholder="Descripción breve"
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             required
           />
         </div>
-        <button type="submit" className="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+        <button 
+          type="submit" 
+          className="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors"
+        >
           Agregar Nueva Tarea
         </button>
       </form>
@@ -58,10 +62,10 @@ function TodoApp() {
           <table className="w-full text-left border-collapse">
             <thead>
               <tr className="bg-slate-50 border-b border-slate-200">
-                <th className="p-4 font-semibold text-slate-700">Tarea</th>
-                <th className="p-4 font-semibold text-slate-700">Descripción</th>
-                <th className="p-4 font-semibold text-slate-700">Estado</th>
-                <th className="p-4 font-semibold text-center text-slate-700">Acciones</th>
+                <th className="p-4 font-semibold text-black">Tarea</th>
+                <th className="p-4 font-semibold text-black">Descripción</th>
+                <th className="p-4 font-semibold text-black">Estado</th>
+                <th className="p-4 font-semibold text-center text-black">Acciones</th>
               </tr>
             </thead>
             <tbody>
@@ -87,7 +91,7 @@ function TodoApp() {
                   <td className="p-4 text-center">
                     <button
                       onClick={() => deleteTask(task.id)}
-                      className="text-red-400 hover:text-red-600 font-medium text-sm transition-colors"
+                      className="text-green-600 hover:text-green-800 font-medium text-sm transition-colors"
                     >
                       Eliminar
                     </button>
